@@ -1,25 +1,43 @@
- Hi, I'm Sudarshan Satish Deshmukh 👋
+Hey there! 👋 I'm Sudarshan Deshmukh
 
-Aspiring Data Analyst
+🎓 B.Sc. Data Science Graduate
 
-I'm a B.Sc. Data Science student interested in turning data into meaningful insights.
- 
-🛠️ Skills
-- SQL / MySQL
-- Microsoft Excel
-- Power BI
-- Python
-- Data Visualization
+📊 Aspiring Data Analyst | Interested in Data Analytics and Visualization
 
-📊 What I'm Working On
-- Data Analysis Projects
-- Interactive Dashboards
-- SQL Data Analysis
-- Python Data Analysis
+I'm a Data Science graduate interested in exploring data, discovering insights, and presenting information through meaningful visualizations.
 
-🎯 Goal
-To start my career as a Data Analyst and continuously improve my data analytics skills.
+I'm continuously learning and improving my practical skills through projects and hands-on practice.
 
-📫 Connect With Me
-- LinkedIn: Coming soon
+🛠️ Skills & Technologies
+
+- **Microsoft Excel**
+- **SQL & MySQL**
+- **Power BI**
+- **Python**
+- **Data Visualization**
+
+📂 Featured Projects
+
+📺 **Netflix Dashboard**
+- Interactive data visualization using Power BI.
+- Exploring Netflix content and trends.
+
+📊 **Superstore Dashboard**
+- Business data analysis using Power BI.
+- Exploring sales and business performance.
+
+🌱 Currently Learning
+- Improving SQL query skills
+- Python for data analysis
+- Building interactive Power BI dashboards
+
+🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn](https://linkedin.com/in/sudarshan-deshmukh-34413b32b/)
 - GitHub: [Sudu7781](https://github.com/Sudu7781)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+*Learning, building, and growing every day.* 🚀
